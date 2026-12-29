@@ -1,0 +1,9 @@
+Package: com.qwexz.pulsetok
+Name: PulseTok
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Clean, lightweight TikTok tweak built from scratch with Liquid Glass / AMOLED / Classic UI themes.
+Maintainer: qwexz
+Author: qwexz
+Section: Tweaks
+Depends: mobilesubstrate
