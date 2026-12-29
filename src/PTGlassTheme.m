@@ -60,7 +60,7 @@
 
     if (style == PTDesignStyleLiquidGlass && !UIAccessibilityIsReduceTransparencyEnabled()) {
         [app configureWithTransparentBackground];
-        app.backgroundEffect = [self glassBackdropEffect];
+        app.backgroundEffect = [UIBlurEffect effectWithStyle:UIBlurEffectStyleSystemUltraThinMaterialDark];
         app.titleTextAttributes = @{NSForegroundColorAttributeName: [UIColor whiteColor]};
         navBar.tintColor = accent;
     } else if (style == PTDesignStyleAMOLED) {
